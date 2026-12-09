@@ -1,0 +1,53 @@
+.palette {
+    display: flex;
+    flex-direction: column;
+}
+
+.palette h2 a {
+    font: inherit;
+}
+
+.palette a {
+    padding: 5px 12px;
+    margin: 0;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.palette > a {
+    padding: 0;
+    margin: 5px auto 0 auto;
+    display: block;
+    width: fit-content;
+}
+
+.palette a:hover {
+    background-color: var(--secondary-color);
+}
+
+.palette a:active {
+    color: var(--accentuation-color);
+    background-color: var(--light-color);
+}
+
+.palette div p {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.palette img {
+    width: 100%;
+    border: 2px solid transparent;
+    padding: 5px;
+    border-radius: 5px;
+    display: block;
+    margin: 0;
+}
+
+.palette img:hover {
+    border-color: var(--main-color);
+}
+
+.palette img:active {
+    border-color: var(--accentuation-color);
+}

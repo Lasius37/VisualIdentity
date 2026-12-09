@@ -1,0 +1,56 @@
+---
+layout: base
+title: Couleur dominante
+full_title: Choisir la couleur dominante
+script_file: assets/js/script_main_color.js
+css_file: assets/css/main_color_style.css
+---
+<div class="title-header">
+    <h1>{{ page.full_title }}</h1>
+    <div>
+        <p>
+            La couleur dominante donne le ton et contribue à l’identité visuelle de votre site. Choisissez une couleur
+            qui correspond à l’ambiance souhaitée et qui s’harmonisera ensuite avec les autres couleurs de votre
+            palette.
+        </p>
+    </div>
+    <search id="search-bar">
+        <label for="color-search">Quels mots vous inspirent ?</label>
+        <input type="search" name="color-search" id="color-search">
+    </search>
+</div>
+
+<div class="content" id="colors">
+    <!-- Le catalogue de couleurs est créé en JS à partir du template -->
+</div>
+
+<template id="color-card-template">
+    <details class="color">
+        <summary class="top">
+            <h2 class="left" data-field="name"></h2>
+            <span class="right">
+                <span class="light-background">
+                    <span class="example"></span>
+                </span>
+                <span class="dark-background">
+                    <span class="example"></span>
+                </span>
+            </span>
+        </summary>
+        <div class="bottom">
+            <div class="left">
+                <div class="color-code">
+                    <p>Code hexadécimal</p>
+                    <p data-field="hex"></p>
+                </div>
+                <div class="color-code">
+                    <p>Code RGB</p>
+                    <p data-field="rgb"></p>
+                </div>
+            </div>
+            <div class="right">
+                <p data-field="inspiration"></p>
+            </div>
+        </div>
+    </details>
+</template>

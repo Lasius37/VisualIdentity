@@ -1,0 +1,11 @@
+.card h2 {
+    border-bottom: 2px solid var(--secondary-color);
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    font-size: 1.2rem;
+    font-family: var(--title-font);
+}
+
+ul > li {
+    list-style: disc inside;
+}

@@ -1,0 +1,90 @@
+---
+layout: base
+title: Éléments visuels
+full_title: Choisir les autres éléments visuels
+script_file: assets/js/script_visuals.js
+css_file: assets/css/visuals_style.css
+---
+
+<div class="title-header">
+    <h1>{{ page.full_title }}</h1>
+    <div>
+        <p>
+            Les icônes illustrent certaines idées ou fonctions et aident les visiteurs à repérer les éléments
+            importants. Choisissez un style d'icônes adapté à votre site, puis personnalisez sa couleur ou sa taille
+            en fonction de l'arrière-plan. Les images doivent aussi être mises en forme en personnalisant les bordures,
+            les couleurs, ou l'ombrage.
+        </p>
+        <p>Nous utilisons des <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener noreferrer">icônes Bootstrap</a> pour votre site.</p>
+    </div>
+</div>
+
+<div class="content">
+    <div class="icons">
+        <div class="options">
+            <div class="control-container">
+                <label for="icon-size">Taille</label>
+                <input type="range" name="icon-size" id="icon-size" min="15" max="50" value="20">
+                <output id="icon-size-value" for="icon-size"></output>
+            </div>
+            <div class="control-container">
+                <label for="icon-color">Couleur</label>
+                <select name="icon-color" id="icon-color">
+                    <option value=""></option>
+                </select>
+            </div>
+            <div class="control-container">
+                <label for="background-color">Arrière-plan</label>
+                <input type="checkbox" id="background-color">
+                <output id="background-color-value" for="background-color">clair</output>
+            </div>
+        </div>
+        <div id="icons-list">
+            <i class="bi bi-gear"></i>
+            <i class="bi bi-gear-fill"></i>
+            <i class="bi bi-people"></i>
+            <i class="bi bi-people-fill"></i>
+            <i class="bi bi-person"></i>
+            <i class="bi bi-person-fill"></i>
+            <i class="bi bi-cursor"></i>
+            <i class="bi bi-cursor-fill"></i>
+            <i class="bi bi-envelope"></i>
+            <i class="bi bi-envelope-fill"></i>
+            <i class="bi bi-telephone"></i>
+            <i class="bi bi-telephone-fill"></i>
+            <i class="bi bi-arrow-right"></i>
+            <i class="bi bi-arrow-right-short"></i>
+            <i class="bi bi-arrow-right-circle"></i>
+            <i class="bi bi-arrow-right-circle-fill"></i>
+            <i class="bi bi-arrow-right-square"></i>
+            <i class="bi bi-arrow-right-square-fill"></i>
+            <i class="bi bi-1-circle"></i>
+            <i class="bi bi-1-circle-fill"></i>
+            <i class="bi bi-1-square"></i>
+            <i class="bi bi-1-square-fill"></i>
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-at"></i>
+        </div>
+    </div>
+
+    <div class="image">
+        <div class="options">
+            <div class="check-container">
+                <div class="control-container">
+                    <label for="border-width">Bordure</label>
+                    <input type="checkbox" name="border-width" id="border-width">
+                </div>
+                <div class="control-container">
+                    <label for="box-shadow">Ombre</label>
+                    <input type="checkbox" name="box-shadow" id="box-shadow">
+                </div>
+            </div>
+            <div class="control-container">
+                <label for="border-radius">Arrondi</label>
+                <input type="range" name="border-radius" id="border-radius" min="0" max="50" value="0">
+                <output id="border-radius-value" for="border-radius">0px</output>
+            </div>
+        </div>
+        <img id="test-image" src="{% link assets/images/test-image.jpg %}" alt="">
+    </div>
+</div>

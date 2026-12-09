@@ -1,0 +1,9 @@
+#main .content .example-container, #main .content .font-options {
+    width: 40%;
+}
+
+.example-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
