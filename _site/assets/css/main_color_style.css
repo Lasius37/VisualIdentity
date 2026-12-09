@@ -1,0 +1,132 @@
+#search-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 5px var(--main-color);
+    margin: 20px auto;
+    width: 30%;
+}
+
+#search-bar label {
+    font-style: italic;
+}
+
+#search-bar input {
+    padding: 5px 8px;
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+    width: 100%;
+    text-align: center;
+    color: var(--main-color);
+    font-style: italic;
+}
+
+#search-bar input:focus {
+    border: 2px solid var(--main-color);
+    background-color: var(--secondary-color);
+    outline: none;
+}
+
+.color {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0;
+}
+
+.color[hidden] {
+    display: none;
+}
+
+.color .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.color .top * {
+    display: block;
+}
+
+.color .top:hover {
+    cursor: pointer;
+}
+
+.color .top:hover > :not(.right) {
+    background-color: var(--secondary-color);
+}
+
+.color .top:active > :not(.right) {
+    background-color: var(--light-color);
+    color: var(--accentuation-color);
+}
+
+.top .left {
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 5px 10px;
+}
+
+.top .right {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.light-background, .dark-background {
+    border-radius: 5px;
+    padding: 10px;
+    margin: 0;
+}
+
+.light-background {
+    background-color: var(--light-color);
+}
+
+.dark-background {
+    background-color: var(--dark-color);
+}
+
+.example {
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    background-color: yellow;
+    margin: 0;
+    padding: 0;
+}
+
+.bottom {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    align-items: flex-end;
+}
+
+.bottom .right {
+    width: 60%;
+    font-size: 0.9rem;
+}
+
+.color-code  {
+    margin-top: 5px;
+}
+
+.color-code :first-child {
+    color: var(--accentuation-color);
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.bottom .right p {
+    font-size: 0.9rem;
+}

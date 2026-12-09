@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <title>Couleur dominante</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/base_style.css">
+    <link rel="stylesheet" href="/assets/css/header_footer_style.css">
+    <link rel="stylesheet" href="/assets/css/main_style.css">
+    <link rel="stylesheet" href="/assets/css/main_color_style.css">
+    <link rel="stylesheet" href="/assets/css/form_elements.css">
+    <script type="module" src="/assets/js/script_main_color.js"></script>
+</head>
+<body>
+    <header id="header">
+        <a href="/">Accueil</a>
+<nav>
+    <a href="/pages/support.html">Accompagner le client</a>
+    <a href="/pages/main_color.html">Couleur dominante</a>
+    <a href="/pages/colors.html">Palettes de couleurs</a>
+    <a href="/pages/fonts.html">Polices d'écriture</a>
+    <a href="/pages/visuals.html">Autres éléments visuels</a>
+</nav>
+    </header>
+    <main id="main">
+        <div class="title-header">
+    <h1>Choisir la couleur dominante</h1>
+    <div>
+        <p>
+            La couleur dominante donne le ton et contribue à l’identité visuelle de votre site. Choisissez une couleur
+            qui correspond à l’ambiance souhaitée et qui s’harmonisera ensuite avec les autres couleurs de votre
+            palette.
+        </p>
+    </div>
+    <search id="search-bar">
+        <label for="color-search">Quels mots vous inspirent ?</label>
+        <input type="search" name="color-search" id="color-search">
+    </search>
+</div>
+
+<div class="content" id="colors">
+    <!-- Le catalogue de couleurs est créé en JS à partir du template -->
+</div>
+
+<template id="color-card-template">
+    <details class="color">
+        <summary class="top">
+            <h2 class="left" data-field="name"></h2>
+            <span class="right">
+                <span class="light-background">
+                    <span class="example"></span>
+                </span>
+                <span class="dark-background">
+                    <span class="example"></span>
+                </span>
+            </span>
+        </summary>
+        <div class="bottom">
+            <div class="left">
+                <div class="color-code">
+                    <p>Code hexadécimal</p>
+                    <p data-field="hex"></p>
+                </div>
+                <div class="color-code">
+                    <p>Code RGB</p>
+                    <p data-field="rgb"></p>
+                </div>
+            </div>
+            <div class="right">
+                <p data-field="inspiration"></p>
+            </div>
+        </div>
+    </details>
+</template>
+    </main>
+    <footer id="footer">
+        <p>Outil d'aide à la conception de sites Internet</p>
+<p>Réalisé pour l'atelier Codage par Guillaume Peyrard</p>
+    </footer>
+</body>
+</html>

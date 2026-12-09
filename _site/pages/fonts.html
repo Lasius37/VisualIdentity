@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <title>Polices d'écriture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/base_style.css">
+    <link rel="stylesheet" href="/assets/css/header_footer_style.css">
+    <link rel="stylesheet" href="/assets/css/main_style.css">
+    <link rel="stylesheet" href="/assets/css/fonts_style.css">
+    <link rel="stylesheet" href="/assets/css/form_elements.css">
+    <script type="module" src="/assets/js/script_fonts.js"></script>
+</head>
+<body>
+    <header id="header">
+        <a href="/">Accueil</a>
+<nav>
+    <a href="/pages/support.html">Accompagner le client</a>
+    <a href="/pages/main_color.html">Couleur dominante</a>
+    <a href="/pages/colors.html">Palettes de couleurs</a>
+    <a href="/pages/fonts.html">Polices d'écriture</a>
+    <a href="/pages/visuals.html">Autres éléments visuels</a>
+</nav>
+    </header>
+    <main id="main">
+        <div class="title-header">
+    <h1>Choisir les polices d'écriture</h1>
+    <div>
+        <p>
+            Pour garder une bonne cohérence, on peut associer deux polices : une pour les titres et une pour le corps du
+            texte. Une seule police peut aussi suffire, en variant sa taille ou son épaisseur. On distingue notamment :
+        </p>
+        <ul>
+            <li>
+                Les polices sans empattement, aux formes simples, souvent associées à un style contemporain.
+            </li>
+            <li>
+                Les polices avec empattement, dont les caractères portent de petits traits ; elles peuvent donner un
+                aspect classique ou éditorial.
+            </li>
+            <li>
+                Les polices cursives ou décoratives, à réserver de préférence aux titres et aux textes courts.
+            </li>
+            <li>
+                Les polices à chasse fixe, où chaque caractère occupe la même largeur, souvent utilisées pour le code.
+            </li>
+        </ul>
+        <p>Nous utilisons les <a href="https://fonts.google.com/" target="_blank" rel="noreferrer noopener">polices Google</a> pour votre site.</p>
+    </div>
+</div>
+
+<div class="content">
+    <div class="example-container">
+        <label for="text-example">Exemple de texte</label>
+        <textarea name="text-example" id="text-example" rows="10">Avec l’atelier graphique, imaginez votre site web. Style chic, élégant, audacieux ou épuré ? Plutôt kaki, jaune ou framboise ? Quelles que soient vos idées, nous vous aidons à créer un site qui vous ressemble.</textarea>
+    </div>
+    <div class="font-options">
+        <fieldset id="first-fieldset">
+            <legend>Police d'écriture</legend>
+            <div class="control-container">
+                <label for="font-name">Nom</label>
+                <select name="font-name" id="font-name">
+                    <option value="" selected></option>
+                    <optgroup id="sans-serif" label="Sans empattement">Police système</optgroup>
+                    <optgroup id="serif" label="Avec empattement"></optgroup>
+                    <optgroup id="cursive" label="Cursives"></optgroup>
+                    <optgroup id="monotype" label="Monotype"></optgroup>
+                </select>
+            </div>
+            <p id="font-comment"></p>
+        </fieldset>
+        <fieldset id="second-fieldset">
+            <legend>Aspect</legend>
+            <div class="control-container">
+                <label for="font-size">Taille</label>
+                <input type="range" name="font-size" id="font-size" min="12" max="42" value="20">
+                <output id="font-size-value" for="font-size"></output>
+            </div>
+            <div class="check-container">
+                <div class="control-container">
+                    <label for="font-weight">Gras</label>
+                    <input type="checkbox" name="font-weight" id="font-weight">
+                </div>
+                <div class="control-container">
+                    <label for="font-style">Italique</label>
+                    <input type="checkbox" name="font-style" id="font-style">
+                </div>
+            </div>
+        </fieldset>
+        <fieldset id="third-fieldset">
+            <legend>Couleurs</legend>
+            <div class="control-container">
+                <label for="text-color">Texte</label>
+                <select id="text-color" name="text-color">
+                    <option value="black"></option>
+                </select>
+            </div>
+            <div class="control-container">
+                <label for="background-color">Arrière-plan</label>
+                <select id="background-color" name="background-color">
+                    <option value="transparent"></option>
+                </select>
+            </div>
+        </fieldset>
+    </div>
+</div>
+    </main>
+    <footer id="footer">
+        <p>Outil d'aide à la conception de sites Internet</p>
+<p>Réalisé pour l'atelier Codage par Guillaume Peyrard</p>
+    </footer>
+</body>
+</html>

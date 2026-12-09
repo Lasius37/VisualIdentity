@@ -1,0 +1,26 @@
+:root {
+    --title-font: "Montserrat", sans-serif;
+    --text-font: "Nunito Sans", sans-serif;
+    --main-color: #000060;
+    --secondary-color: #ddddff;
+    --accentuation-color: #610500;
+    --dark-color: #303030;
+    --light-color: #ffffff;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body * {
+    font-size: 1.05rem;
+    font-family: var(--text-font);
+    color: var(--dark-color);
+    box-sizing: border-box;
+}
+
+h2, p, li, ul, ol, h3, section {
+    padding: 0;
+    margin: 0;
+}

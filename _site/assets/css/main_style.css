@@ -1,0 +1,57 @@
+#main {
+    margin: 50px 150px;
+}
+
+#main .title-header {
+    margin-bottom: 30px;
+}
+
+#main h1 {
+    font-family: var(--title-font);
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding: 10px 0;
+    color: var(--main-color);
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+#main .title-header ul {
+    list-style: disc inside;
+    padding-left: 20px;
+}
+
+#main .content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+#main .content > * {
+    box-shadow: 0 0 5px var(--main-color);
+    border-radius: 20px;
+    padding: 20px;
+    width: 30%;
+}
+
+#main h2 {
+    font-family: var(--title-font);
+}
+
+p a {
+    color: var(--main-color);font-weight: bold;
+    padding: 0 5px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+p a:hover {
+    background-color: var(--secondary-color);
+}
+
+p a:active {
+    color: var(--accentuation-color);
+    background-color: var(--light-color);
+}
