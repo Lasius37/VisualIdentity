@@ -13,9 +13,9 @@
     <link rel="stylesheet" href="{{ site.baseurl }}{% link assets/css/base_style.css %}">
     <link rel="stylesheet" href="{{ site.baseurl }}{% link assets/css/header_footer_style.css %}">
     <link rel="stylesheet" href="{{ site.baseurl }}{% link assets/css/main_style.css %}">
-    <link rel="stylesheet" href="{{ page.css_file | relative_url }}">
+    <link rel="stylesheet" href="{{ site.baseurl }}{{ page.css_file | relative_url }}">
     <link rel="stylesheet" href="{{ site.baseurl }}{% link assets/css/form_elements.css %}">
-    <script type="module" src="{{ page.script_file | relative_url }}"></script>
+    <script type="module" src="{{ site.baseurl }}{{ page.script_file | relative_url }}"></script>
 </head>
 <body>
     <header id="header">
