@@ -2,7 +2,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
     width: fit-content;
     padding: 20px;
     border-radius: 20px;
@@ -13,6 +13,20 @@
 
 #search-bar label {
     font-style: italic;
+}
+
+#search-bar div {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+#search-bar i {
+    color: var(--main-color);
+    font-size: 1.3rem;
 }
 
 #search-bar input {

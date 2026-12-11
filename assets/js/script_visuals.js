@@ -18,7 +18,11 @@ const updateIconsEnvironment = () => {
         if (iconColor.value !== "") {
             icon.style.color = iconColor.value;
         } else {
-            icon.style.color = "var(--dark-color)"
+            if (backgroundColor.checked) {
+                icon.style.color = "var(--light-color)";
+            } else {
+                icon.style.color = "var(--dark-color)";
+            }
         }
     }
 }
